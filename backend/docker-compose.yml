@@ -1,0 +1,21 @@
+services:
+  postgres:
+    container_name: postgres_mobileRepair
+    image: postgres:14
+    restart: always
+    environment:
+      POSTGRES_USER: majid
+      POSTGRES_PASSWORD: majid
+      POSTGRES_DB: MobileRepairShopDB
+    ports:
+      - "5432:5432"
+
+  pgadmin:
+    container_name: pgadmin_mobileRepair
+    image: dpage/pgadmin4
+    restart: always
+    environment:
+      PGADMIN_DEFAULT_EMAIL: shoble33@hotmail.com
+      PGADMIN_DEFAULT_PASSWORD: majid
+    ports:
+      - "5050:80"
